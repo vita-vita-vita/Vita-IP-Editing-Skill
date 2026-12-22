@@ -1,2 +1,3 @@
 # Vita-IP-Editing-Skill
 An AI-powered video editing skill that transforms raw talking-head footage into signature personal-brand videos with dynamic captions, creative transitions, sound effects, and automated editing via Jianying MCP.
+An AI-powered video editing skill for personal brands and content creators, designed to turn raw talking-head footage into engaging, professionally edited short-form videos through a single prompt. Built for Jianying (CapCut China) MCP, it features dynamic handwritten captions, cinematic warm tones, natural jump cuts, animated typography, contextual sound effects, and picture-in-picture storytelling while preserving the creator’s authentic personality and unique visual identity.
